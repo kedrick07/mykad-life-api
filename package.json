@@ -1,0 +1,56 @@
+{
+  "name": "mykad-life-api",
+  "version": "1.0.0",
+  "description": "MyKad L.I.F.E. Backend API - Birth Registration System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "seed:kig": "node src/migrations/seedKIG.js",
+    "seed:users": "node src/migrations/seedUsers.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kedrick07/mykad-life-api.git"
+  },
+  "keywords": [
+    "mykad",
+    "birth-registration",
+    "orang-asli",
+    "inclusivity"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kedrick07/mykad-life-api/issues"
+  },
+  "homepage": "https://github.com/kedrick07/mykad-life-api#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "connect-mongo": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "passport-local": "^1.0.0",
+    "rate-limit-mongo": "^2.3.2",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  }
+}

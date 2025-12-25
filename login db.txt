@@ -1,0 +1,3 @@
+username: kedrick07
+password: kepalabapakkau
+connection string: mongodb+srv://kedrick07:kepalabapakkau@mykad-life-cluster.sd2op2p.mongodb.net/?appName=mykad-life-cluster
